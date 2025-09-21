@@ -242,12 +242,6 @@ class InferConfig {
     }
 
     private static String findExecutableOnPath(String name) {
-        for (var dirname : System.getenv("PATH").split(File.pathSeparator)) {
-            var file = new File(dirname, name);
-            if (file.isFile() && file.canExecute()) {
-                return file.getAbsolutePath();
-            }
-        }
         return null;
     }
 
